@@ -1,12 +1,12 @@
 # Kaggle-Test-Scores-Competition
 
-Project for the Kaggle Playground Test Scores Prediction Competition, progressively developed through my own experiments and improvements.
+Project for the Kaggle Playground Series Test Scores Prediction Competition, progressively developed through my own experiments and improvements.
 
 ---
 
 ## Competition Overview
 
-This competition challenges participants to predict exam scores using a variety of input features. The goal is to develop models that generalise well, with submissions evaluated on a hidden test set using Root Mean Squared Error (RMSE).
+This competition challenges participants to predict exam scores using a variety of input features. The goal is to develop models that generalise well, with submissions evaluated using Root Mean Squared Error (RMSE).
 
 ---
 
